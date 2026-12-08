@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>وصفة — دليل المطبخ العربي</title>
+<meta name="description" content="وصفات مصرية وعربية بخطوات واضحة، مع مقياس للكميات حسب عدد الأفراد.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+
+  <header class="masthead">
+    <div class="masthead__top">
+      <span class="masthead__issue">العدد ٠١ — مطبخ البيت</span>
+      <span class="masthead__mark">وصفة</span>
+      <span class="masthead__tag">أكل بسيط، طعم كبير</span>
+    </div>
+    <div class="masthead__hero">
+      <h1>اطبخ حاجة تحبها الليلة</h1>
+      <p>اثنتا عشرة وصفة من المطبخ المصري والعربي، بمقادير مظبوطة وخطوات مش هتلخبطك. غيّر عدد الأفراد والمقادير تتظبط لوحدها.</p>
+    </div>
+    <div class="searchbar">
+      <input id="search" type="search" placeholder="دوّر على وصفة أو مكوّن…" aria-label="ابحث في الوصفات">
+      <span class="searchbar__hint" id="count">١٢ وصفة</span>
+    </div>
+    <nav class="filters" id="filters" aria-label="تصفية حسب النوع"></nav>
+  </header>
+
+  <main>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>مفيش وصفة بالاسم ده. جرّب كلمة تانية زي «ملوخية» أو «بسبوسة».</p>
+  </main>
+
+  <footer class="foot">
+    <span>وصفة — مجلة مطبخ تجريبية</span>
+    <span>المقادير بتتظبط على عدد الأفراد</span>
+  </footer>
+</div>
+
+<aside class="sheet" id="sheet" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+  <div class="sheet__panel" id="sheetPanel"></div>
+</aside>
+
+<script src="app.js"></script>
+</body>
+</html>
